@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Backend Server",
+			"type": "shell",
+			"command": "cd ../../../../backend && npm install && node server.js"
+		},
+		{
+			"label": "Run Frontend Dev",
+			"type": "shell",
+			"command": "npm run dev"
+		}
+	]
+}
